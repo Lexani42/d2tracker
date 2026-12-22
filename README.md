@@ -5,10 +5,15 @@ Uses OpenDota API to track ranked activity and generates some stuff (detailed be
 
 # Why?
 The most reasonable question is "There is already dotabuff, dotaplus by overwolf and so on, and that's fair point, but each of these trackers don't met my primary wish
+
 So the only thing I wanted is to get W-L (% and absolute) stats for ranked solo queue and party queue. And have it on one page
+
 I would love to try self-hosted Grafana dashboard for these things if only I wasn't so lazy to configure it :)
+
 But so is it here. Vibecoded using local qwen4 application that probably met all my requirements in a moment of time
+
 This thing will be mainteined depending of how quick I will need new feature. And no second faster
+
 If only in 2154th year someone will find it - you're free to use it in ANY way you wish. If someone will find it, fork and make some changes before I die - you're free to open any PR and I will check it. Your PR will be merged only if you will face the philisophy though
 
 # What does it have?
@@ -29,6 +34,7 @@ Here is:
 3. In-memory cache which is refreshed every 5 minutes
 4. Configurable `--host`, `--port` and `--account-id` CLI args (default is 127.0.01:8080 and account ID is required)
 5. Simple Dockerfile and Docker Compose config
+
 There is no database, no authentication, no access to STRATZ, no unnecessary abstractions 
 
 # How to run
