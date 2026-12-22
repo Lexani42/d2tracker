@@ -4,7 +4,7 @@ Simple self-hosted Dota 2 ranked analytics dashboard using Go, HTML, CSS and Cha
 Uses OpenDota API to track ranked activity and generates some stuff (detailed below)
 
 # Why?
-The most reasonable question is "There is already dotabuff, dotaplus by overwolf and so on, and that's fair point, but each of these trackers don't met my primary wish
+The most reasonable question is "There is already dotabuff, dotaplus by overwolf and so on", and that's fair point, but each of these trackers don't met my primary wish
 
 So the only thing I wanted is to get W-L (% and absolute) stats for ranked solo queue and party queue. And have it on one page
 
