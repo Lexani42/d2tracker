@@ -10,9 +10,9 @@ So the only thing I wanted is to get W-L (% and absolute) stats for ranked solo 
 
 I would love to try self-hosted Grafana dashboard for these things if only I wasn't so lazy to configure it :)
 
-But so is it here. Vibecoded using local qwen4 application that probably met all my requirements in a moment of time
+But so is it here. Vibecoded using local qwen4, application that probably met all my requirements in a moment of time
 
-This thing will be mainteined depending of how quick I will need new feature. And no second faster
+This thing will be mainteined depending of how quick I will need new feature. And no second earlier
 
 If only in 2154th year someone will find it - you're free to use it in ANY way you wish. If someone will find it, fork and make some changes before I die - you're free to open any PR and I will check it. Your PR will be merged only if you will face the philisophy though
 
