@@ -1,0 +1,10 @@
+services:
+  d2tracker:
+    build: .
+    container_name: d2tracker
+    # Bind all interfaces so the published port is reachable from the host.
+    # The account ID comes from D2_ACCOUNT_ID (e.g. in a .env file); compose refuses to start without it.
+    command: ["--host", "0.0.0.0", "--account-id", "${D2_ACCOUNT_ID:?set D2_ACCOUNT_ID in .env or the environment}"]
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

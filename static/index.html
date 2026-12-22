@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dota 2 Ranked Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<header>
+  <div class="title-row">
+    <h1>Dota 2 Ranked Tracker</h1>
+    <span class="status"><span class="dot pending" id="status-dot"></span><span id="status-text">Loading…</span></span>
+  </div>
+  <p class="sub">OpenDota account <span id="account-id">…</span> · ranked queue · last 90 days · cached, refreshed every 5 minutes</p>
+  <p class="sub note">All MMR figures are estimates: +25 per win, −25 per loss. Daily buckets are UTC.</p>
+</header>
+
+<main>
+  <section class="cards" id="cards" aria-label="Match summaries"></section>
+
+  <section class="controls" aria-label="Chart filters">
+    <label>Period
+      <select id="filter-period">
+        <option value="7">Last 7 days</option>
+        <option value="30">Last 30 days</option>
+        <option value="90" selected>Last 90 days</option>
+      </select>
+    </label>
+    <label>Matchmaking
+      <select id="filter-category">
+        <option value="overall" selected>Overall</option>
+        <option value="solo">Solo</option>
+        <option value="party">Party</option>
+      </select>
+    </label>
+  </section>
+
+  <section class="charts">
+    <article class="panel">
+      <h3>Cumulative estimated MMR</h3>
+      <p class="note">Starts from 0 at the beginning of the selected period.</p>
+      <div class="chart-wrap">
+        <canvas id="chart-progression"></canvas>
+        <p class="chart-empty" id="empty-progression">Waiting for data…</p>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Daily estimated MMR change</h3>
+      <p class="note">Sum of +25 / −25 per game, per UTC day.</p>
+      <div class="chart-wrap">
+        <canvas id="chart-daily"></canvas>
+        <p class="chart-empty" id="empty-daily">Waiting for data…</p>
+      </div>
+    </article>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
